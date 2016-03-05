@@ -1,6 +1,3 @@
-The Vision
-==========
-
 The vision is to create an online application which provides the means to have an online session of Pen and Paper role playing games with friends.
 
 Therefore, a master may open a new game based on a defined rule set (from known Pen and Paper games) or define his own rule set, dice design, etc.
